@@ -1,0 +1,110 @@
+/* ===== БАЗОВАЯ АКАДЕМИЧЕСКАЯ ПАЛИТРА ===== */
+:root {
+    --primary-color: #31363d;
+    --secondary-color: #8d969d;
+    --light-color: #4a4d5c;
+    --border-color: #434343;
+}
+
+/* ===== ОБЩИЙ ВИД СТРАНИЦЫ ===== */
+body {
+    background-color: var(--light-color);
+    font-size: 16px;
+}
+
+.card-body {
+    background-color: #23262a !important;
+    color: #ffffff !important;
+}
+
+.card-body:hover {
+    box-shadow: inset 0 0 6px rgba(9, 50, 255, 0.862) !important;;
+}
+
+/* ===== НАВИГАЦИЯ ===== */
+.navbar {
+    background-color: var(--primary-color) !important;
+    box-shadow: none !important;
+}
+
+.navbar-brand span {
+    font-size: 1.25rem;
+    font-weight: 500;
+}
+
+.nav-link {
+    color: #ffffff !important;
+}
+
+.nav-link:hover {
+    text-decoration: underline;
+}
+
+/* ===== КАРТОЧКИ ===== */
+.card {
+    border-radius: 0.25rem;
+    border: 1px solid var(--border-color);
+    box-shadow: none !important;
+    transition: none;
+}
+
+.card:hover {
+    transform: none;
+}
+
+/* ===== ВЫДЕЛЕНИЕ РАЗДЕЛОВ ===== */
+.section-highlighted {
+    background-color: #e8f0fe !important;
+}
+
+/* ===== ASIDE ===== */
+aside {
+    cursor: pointer;
+    border: 1px dashed var(--border-color);
+}
+
+/* ===== ТАБЛИЦА ===== */
+.table th {
+    cursor: pointer;
+    background-color: #f1f3f5;
+}
+
+.table th:hover {
+    background-color: #413bff;
+}
+
+.column-highlighted {
+    box-shadow: inset 0 0 6px rgba(255, 58, 58, 0.25) !important;
+}
+
+/* ===== ФОРМА ===== */
+.form-control,
+.form-control-color {
+    border-radius: 0.25rem;
+}
+
+.form-field-highlight-red {
+    background-color: rgba(220, 53, 69, 0.15) !important;
+}
+
+.form-field-highlight-green {
+    background-color: rgba(25, 135, 84, 0.15) !important;
+}
+
+.form-field-highlight-blue {
+    background-color: rgba(13, 110, 253, 0.15) !important;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: var(--primary-color);
+}
+
+footer a {
+    color: #dce3ea !important;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
